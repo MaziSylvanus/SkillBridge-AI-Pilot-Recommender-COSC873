@@ -1,1 +1,10 @@
+# Raw third-party datasets (do not redistribute on GitHub)
+*.csv
+data/
 
+# Python / Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
